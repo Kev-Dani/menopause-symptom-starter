@@ -27,6 +27,10 @@ The guide will ask a few questions about you, then explain what applies to your 
 
 This plugin is a set of written instructions only. It does not collect, store or send any data, and it does not connect to any outside service.
 
+## About the paid version
+
+Kev-Dani also sells a complete version of this toolkit (the Menopause Symptom Toolkit) separately, through Payhip. This free Starter does not advertise it. The skill may mention the Premium Payhip link once, only if the user asks whether there is more. It never mentions it on its own and never next to a safety reply. There are no ads or affiliate links. The free Starter is complete and useful on its own.
+
 ## Troubleshooting and support
 
 If the guide does not respond as described, start a new chat and check that the plugin is enabled. For questions or problems, open an issue at https://github.com/Kev-Dani/menopause-symptom-starter/issues
